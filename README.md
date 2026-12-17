@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.0.2 | [`v2.0.2`](https://github.com/chainguard-actions/oras-project-setup-oras/tree/v2.0.2) | [`005458a`](https://github.com/oras-project/setup-oras/commit/005458ad77f1c8facd38a094e4af2e69e5607ff4) | [`HARDENING.md`](https://github.com/chainguard-actions/oras-project-setup-oras/blob/v2.0.2/HARDENING.md) |
 | v2.0.3 | [`v2.0.3`](https://github.com/chainguard-actions/oras-project-setup-oras/tree/v2.0.3) | [`5e2f248`](https://github.com/oras-project/setup-oras/commit/5e2f2482b30b0cb3e14e67f89a80c88c659a7c63) | [`HARDENING.md`](https://github.com/chainguard-actions/oras-project-setup-oras/blob/v2.0.3/HARDENING.md) |
 | v2.0.4 | [`v2.0.4`](https://github.com/chainguard-actions/oras-project-setup-oras/tree/v2.0.4) | [`ac73509`](https://github.com/oras-project/setup-oras/commit/ac735097e22fe643015b0d19645f7c9a69942128) | [`HARDENING.md`](https://github.com/chainguard-actions/oras-project-setup-oras/blob/v2.0.4/HARDENING.md) |
+| v2.0.5 | [`v2.0.5`](https://github.com/chainguard-actions/oras-project-setup-oras/tree/v2.0.5) | [`7aaaa39`](https://github.com/oras-project/setup-oras/commit/7aaaa39a92a58d993bf61fb110ec1fe52ce4b965) | [`HARDENING.md`](https://github.com/chainguard-actions/oras-project-setup-oras/blob/v2.0.5/HARDENING.md) |
 
 ## Privacy
 
