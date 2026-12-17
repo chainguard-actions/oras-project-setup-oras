@@ -1,6 +1,16 @@
 {
   "owner": "oras-project",
   "repo": "setup-oras",
-  "version": "",
-  "url": "https://github.com/oras-project/setup-oras"
+  "version": "v2.0.5",
+  "commit_sha": "7aaaa39a92a58d993bf61fb110ec1fe52ce4b965",
+  "url": "https://github.com/oras-project/setup-oras",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/oras-project/setup-oras/v2.0.5/sha256-20eb3a6f85d33a30fc1299f6e360dceea6d534b5c6d3edac846454004dcf6ffe.tar.gz",
+    "sha256": "20eb3a6f85d33a30fc1299f6e360dceea6d534b5c6d3edac846454004dcf6ffe",
+    "size_bytes": 348918
+  }
 }
